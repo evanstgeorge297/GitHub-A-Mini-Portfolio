@@ -1,0 +1,4 @@
+# This .gitignore file will ignore the following file types:
+*.log
+node_modules/
+.env
